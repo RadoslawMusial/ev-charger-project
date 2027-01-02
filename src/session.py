@@ -8,7 +8,7 @@ class ChargingSession(Charger):
         super().__init__()
         self.price_per_kwh = price_per_kwh
         self.energy = 0
-        self.power_kw = 0
+        self.power_kw = 60
         self.available_kw = available_kw
         self.wanted_kw_per_car = wanted_kw_per_car
 
